@@ -2,3 +2,5 @@ langchain
 langchain-ollama
 langchain-mongodb
 langchain-chroma
+pandas
+pdfplumber
